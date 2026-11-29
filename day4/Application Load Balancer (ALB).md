@@ -240,17 +240,5 @@ Successfully created an Application Load Balancer and registered two EC2 web ser
 
 Verified that both targets were healthy and that the ALB DNS name successfully displayed responses from both web servers.
 
-**Status: Completed**
 
-## Screenshots
 
-Add your practical screenshots below:
-
-1. Two EC2 instances running in different Availability Zones.
-2. ALB-SG inbound rules.
-3. ALB-Web-SG inbound rules.
-4. Target Group showing both targets as Healthy.
-5. Application Load Balancer showing Active state.
-6. ALB listener forwarding traffic to `ALB-TG`.
-7. Browser displaying Server 1 response.
-8. Browser displaying Server 2 response.
